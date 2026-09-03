@@ -200,6 +200,9 @@
 	"arachnin-rogue": {
 		"name": "Arachnin Rogue"
 	},
+	"arachnin-slayer": {
+		"name": "Arachnin Slayer"
+	},
 	"arachnin-soldier": {
 		"name": "Arachnin Soldier"
 	},
@@ -208,9 +211,6 @@
 	},
 	"arachnin-spy": {
 		"name": "Arachnin Spy"
-	},
-	"arachnins-slayer": {
-		"name": "Arachnins Slayer"
 	},
 	"archaeologist-trainee": {
 		"name": "Archaeologist Trainee"
@@ -301,6 +301,9 @@
 	},
 	"baublemaster": {
 		"name": "Baublemaster"
+	},
+	"bean-sidhe-slayer": {
+		"name": "Bean Sidhe Slayer"
 	},
 	"bear-slayer": {
 		"name": "Bear Slayer"
@@ -428,8 +431,8 @@
 	"blustering-barnacle": {
 		"name": "Blustering Barnacle"
 	},
-	"bogles-slayer": {
-		"name": "Bogles Slayer"
+	"bogle-slayer": {
+		"name": "Bogle Slayer"
 	},
 	"bolt-trainer": {
 		"name": "Bolt Trainer"
@@ -833,8 +836,8 @@
 	"dimension-hopper": {
 		"name": "Dimension Hopper"
 	},
-	"dinnshenchas-slayer": {
-		"name": "Dinnshenchas Slayer"
+	"dinnshencha-slayer": {
+		"name": "Dinnshencha Slayer"
 	},
 	"divebomber": {
 		"name": "Divebomber"
@@ -965,8 +968,8 @@
 	"druid-trainer": {
 		"name": "Druid Trainer"
 	},
-	"dryads-slayer": {
-		"name": "Dryads Slayer"
+	"dryad-slayer": {
+		"name": "Dryad Slayer"
 	},
 	"duck-slayer": {
 		"name": "Duck Slayer"
@@ -1217,8 +1220,8 @@
 	"farmstock-eater": {
 		"name": "Farmstock Eater"
 	},
-	"fays-slayer": {
-		"name": "Fays Slayer"
+	"fay-slayer": {
+		"name": "Fay Slayer"
 	},
 	"feralkin-slayer": {
 		"name": "Feralkin Slayer"
@@ -1601,6 +1604,9 @@
 	"hydrania-slayer": {
 		"name": "Hydrania Slayer"
 	},
+	"ice-elf-slayer": {
+		"name": "Ice Elf Slayer"
+	},
 	"ice-troll-slayer": {
 		"name": "Ice Troll Slayer"
 	},
@@ -1876,6 +1882,9 @@
 	},
 	"level-950-goods": {
 		"name": "Level 950 Goods"
+	},
+	"lhiannan-shee-slayer": {
+		"name": "Lhiannan-Shee Slayer"
 	},
 	"liche-lord-slayer": {
 		"name": "Liche Lord Slayer"
@@ -2200,9 +2209,6 @@
 	},
 	"necromancy-trainer": {
 		"name": "Necromancy Trainer"
-	},
-	"necrotic-warrior-slayer": {
-		"name": "Necrotic Warrior Slayer"
 	},
 	"necryte-slayer": {
 		"name": "Necryte Slayer"
@@ -3110,8 +3116,8 @@
 	"spook-slayer": {
 		"name": "Spook Slayer"
 	},
-	"spriggans-slayer": {
-		"name": "Spriggans Slayer"
+	"spriggan-slayer": {
+		"name": "Spriggan Slayer"
 	},
 	"spring-vendor": {
 		"name": "Spring vendor"
@@ -3218,8 +3224,8 @@
 	"swords-trainer": {
 		"name": "Swords Trainer"
 	},
-	"sylphs-slayer": {
-		"name": "Sylphs Slayer"
+	"sylph-slayer": {
+		"name": "Sylph Slayer"
 	},
 	"tailor-of-fine-things": {
 		"name": "Tailor of Fine Things"
@@ -3245,14 +3251,8 @@
 	"terranticle-slayer": {
 		"name": "Terranticle Slayer"
 	},
-	"the-bean-sidhe-slayer": {
-		"name": "The Bean Sidhe Slayer"
-	},
 	"the-catcher": {
 		"name": "The Catcher"
-	},
-	"the-lhiannan-shee-slayer": {
-		"name": "The Lhiannan-Shee Slayer"
 	},
 	"tiger-slayer": {
 		"name": "Tiger Slayer"
@@ -3506,20 +3506,20 @@
 	"witche-slayer": {
 		"name": "Witche Slayer"
 	},
-	"witches-bat-slayer": {
-		"name": "Witches Bat Slayer"
-	},
-	"witches-black-cat-slayer": {
-		"name": "Witches Black Cat Slayer"
-	},
-	"witches-newt-slayer": {
-		"name": "Witches Newt Slayer"
-	},
-	"witches-toad-slayer": {
-		"name": "Witches Toad Slayer"
-	},
 	"witchs-assistant": {
 		"name": "Witch`s Assistant"
+	},
+	"witchs-bat-slayer": {
+		"name": "Witch`s Bat Slayer"
+	},
+	"witchs-black-cat-slayer": {
+		"name": "Witch`s Black Cat Slayer"
+	},
+	"witchs-newt-slayer": {
+		"name": "Witch`s Newt Slayer"
+	},
+	"witchs-toad-slayer": {
+		"name": "Witch`s Toad Slayer"
 	},
 	"wizard-in-training": {
 		"name": "Wizard in Training"
